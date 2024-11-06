@@ -1,0 +1,33 @@
+cmake_minimum_required(VERSION 3.24)
+project(binding)
+
+# Setup vcpkg script with CMake (note: should be placed before project() call)
+set(CMAKE_TOOLCHAIN_FILE ${CMAKE_CURRENT_SOURCE_DIR}/../vcpkg/scripts/buildsystems/vcpkg.cmake CACHE STRING "Vcpkg toolchain file")
+
+#set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} "${CMAKE_CURRENT_LIST_DIR}/src/CMake/")
+
+message("Make file ${CMAKE_TOOLCHAIN_FILE}")
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_EXTENSIONS OFF)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+find_package(Python COMPONENTS Interpreter Development)
+find_package(pybind11 CONFIG)
+find_package(fmt REQUIRED)
+
+#find_package(range-v3 REQUIRED)
+#find_package(cxxopts REQUIRED)
+
+
+# https://github.com/smfrpc/smf/blob/master/cmake/smfc_generator.cmake#L58-L69
+include_directories(${CMAKE_CURRENT_BINARY_DIR}/src)
+add_subdirectory(src/core)
+add_subdirectory(src/interface)
+
+#        range-v3::range-v3
+#        cxxopts::cxxopts)
+# set the CXX flag to turn off compile optimization
+set(CMAKE_CXX_FLAGS "-g -O0")
+# -fsanitize=address -fno-omit-frame-pointer
+add_compile_options(-fsanitize=address -fno-omit-frame-pointer)
+add_link_options(-fsanitize=address -fno-omit-frame-pointer)
