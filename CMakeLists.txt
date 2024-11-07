@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.24)
-project(binding)
+project(bench LANGUAGES CXX)
 
 # Setup vcpkg script with CMake (note: should be placed before project() call)
 set(CMAKE_TOOLCHAIN_FILE ${CMAKE_CURRENT_SOURCE_DIR}/../vcpkg/scripts/buildsystems/vcpkg.cmake CACHE STRING "Vcpkg toolchain file")
@@ -7,11 +7,12 @@ set(CMAKE_TOOLCHAIN_FILE ${CMAKE_CURRENT_SOURCE_DIR}/../vcpkg/scripts/buildsyste
 #set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} "${CMAKE_CURRENT_LIST_DIR}/src/CMake/")
 
 message("Make file ${CMAKE_TOOLCHAIN_FILE}")
-set(CMAKE_CXX_STANDARD 23)
-set(CMAKE_CXX_EXTENSIONS OFF)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_STANDARD 23 CACHE STRING "C++ version selection")  # or 11, 14, 17, 20
+set(CMAKE_CXX_STANDARD_REQUIRED ON)  # optional, ensure standard is supported
+set(CMAKE_CXX_EXTENSIONS OFF)  # optional, keep compiler extensions off
 
-find_package(Python COMPONENTS Interpreter Development)
+
+find_package(Python COMPONENTS Interpreter Development REQUIRED)
 find_package(pybind11 CONFIG)
 find_package(fmt REQUIRED)
 
@@ -27,7 +28,7 @@ add_subdirectory(src/interface)
 #        range-v3::range-v3
 #        cxxopts::cxxopts)
 # set the CXX flag to turn off compile optimization
-set(CMAKE_CXX_FLAGS "-g -O0")
+#set(CMAKE_CXX_FLAGS "-g -O0")
 # -fsanitize=address -fno-omit-frame-pointer
-add_compile_options(-fsanitize=address -fno-omit-frame-pointer)
-add_link_options(-fsanitize=address -fno-omit-frame-pointer)
+#add_compile_options(-fsanitize=address -fno-omit-frame-pointer)
+#add_link_options(-fsanitize=address -fno-omit-frame-pointer)

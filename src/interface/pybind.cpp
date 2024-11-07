@@ -13,11 +13,13 @@ int greet(std::string name) {
     std::cout << name << std::endl;
     return 0;
 }
-PYBIND11_MODULE(libpricing, m) {
+// py::scoped_interpreter guard{}; // start the interpreter and keep it alive
+// py::print("Hello, World!"); // use the Python API
+PYBIND11_MODULE(binding, m) {
     m.doc() = "pybind11 example plugin"; // optional module docstring
 
-    py::bind_vector<std::vector<int>>(m, "VectorInt");
-    py::bind_vector<std::vector<float>>(m, "VectorFloat");
+    // py::bind_vector<std::vector<int>>(m, "VectorInt");
+    // py::bind_vector<std::vector<float>>(m, "VectorFloat");
 
     m.def("add", &add, "A function that adds two numbers");
     m.def("greet", &greet, "A function that greets");
