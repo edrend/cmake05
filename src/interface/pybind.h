@@ -1,5 +1,3 @@
 #pragma once
 
-class pybind {
-
-};
+int add(int i, int j);
