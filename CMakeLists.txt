@@ -14,7 +14,7 @@ message("Make file ${CMAKE_TOOLCHAIN_FILE}")
 
 find_package(Python COMPONENTS Interpreter Development REQUIRED)
 find_package(pybind11 CONFIG REQUIRED)
-find_package(fmt REQUIRED)
+#find_package(fmt REQUIRED)
 
 message("Found Python ${PYTHON_EXECUTABLE} version: ${Python_VERSION}")
 message("Found pybind ${pybind11_VERSION}")

@@ -3,7 +3,7 @@ PRESET:="linux-gcc-release"
 
 build:
 	cmake --preset {{PRESET}} -S /home/edik/dev/cmake05lib -B /home/edik/dev/cmake05lib/build
-	cmake --build /home/edik/dev/cmake05lib/build --preset {{PRESET}}
+	cmake --build /home/edik/dev/cmake05lib/build -j 10
 
 test: build
   python test/test_load.py 
