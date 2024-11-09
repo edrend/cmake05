@@ -1,7 +1,15 @@
 #include <nanobind/nanobind.h>
+#include "../core/Point.h"
 
 int add(int a, int b) { return a + b; }
 
+namespace nb = nanobind;
+
 NB_MODULE(nbind, m) {
     m.def("add", &add);
-}
+    nb::class_<Point>(m, "Point")
+        .def(nb::init<>())
+        .def(nb::init<double, double>())
+        .def("print", &Point::print);
+        //.def_rw("x", &Point::x);
+ }
