@@ -1,9 +1,10 @@
 #pybind11_add_module(binding pybind.cpp)
 add_library(binding MODULE  
     pybind.cpp)
-#install(TARGETS example DESTINATION .)
+  #add_library(nbind MODULE  
+  #  nbind.cpp)
 #target_link_libraries(binding PRIVATE pybind11::embed)
-
+nanobind_add_module(nbind nbind.cpp)
 #target_link_libraries(binding
 #        PRIVATE
 #        core

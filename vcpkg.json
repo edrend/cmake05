@@ -4,8 +4,7 @@
   "dependencies": [
     "cxxopts",
     "fmt",
-    {
-        "name": "pybind11"
-    }
+    "nanobind",
+    "pybind11"
   ]
 }
