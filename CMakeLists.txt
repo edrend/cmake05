@@ -14,7 +14,7 @@ message("Make file ${CMAKE_TOOLCHAIN_FILE}")
 
 find_package(Python COMPONENTS Interpreter Development REQUIRED)
 find_package(pybind11 CONFIG REQUIRED)
-#find_package(fmt REQUIRED)
+find_package(fmt REQUIRED)
 
 message("Found Python ${PYTHON_EXECUTABLE} version: ${Python_VERSION}")
 message("Found pybind ${pybind11_VERSION}")
@@ -24,11 +24,11 @@ message("Found pybind ${pybind11_VERSION}")
 
 # https://github.com/smfrpc/smf/blob/master/cmake/smfc_generator.cmake#L58-L69
 #include_directories(${CMAKE_CURRENT_BINARY_DIR}/src)
-#add_subdirectory(src/core)
-#add_subdirectory(src/interface)
+add_subdirectory(src/core)
+add_subdirectory(src/interface)
 
-pybind11_add_module(binding src/interface/pybind.cpp)
-target_link_libraries(binding PRIVATE pybind11::pybind11)
+#pybind11_add_module(binding src/interface/pybind.cpp)
+#target_link_libraries(binding PRIVATE pybind11::pybind11)
 #        range-v3::range-v3
 #        cxxopts::cxxopts)
 # set the CXX flag to turn off compile optimization

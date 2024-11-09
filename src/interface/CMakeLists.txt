@@ -4,11 +4,15 @@ add_library(binding MODULE
 #install(TARGETS example DESTINATION .)
 #target_link_libraries(binding PRIVATE pybind11::embed)
 
+#target_link_libraries(binding
+#        PRIVATE
+#        core
+#        fmt::fmt
+#        pybind11::lto
+#        pybind11::embed
+#        pybind11::module)
 target_link_libraries(binding
         PRIVATE
         core
-        fmt::fmt
-        pybind11::lto
-        pybind11::embed
-        pybind11::module)
+        pybind11::pybind11)
 pybind11_extension(binding)
