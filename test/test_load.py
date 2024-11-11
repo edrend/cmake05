@@ -29,11 +29,21 @@ def pybind_test():
 @perf("nano")
 def nanobind_test():
     nbind.add(1,5)
+
+@perf("pybind mem")
+def pybind_mem():
+    binding.Point(1,2)
+@perf("nanobind mem")
+def nano_mem():
+    nbind.Point(1,2)
+
 pybind_test()
 nanobind_test()
+pybind_mem()
+nano_mem()
 
 ps = []
-for i in range(10000000):
+for i in range(100000):
     ps.append(binding.Point(i,i))
 input("Press any key")
 #cProfile.run('binding.add(1,2)')
