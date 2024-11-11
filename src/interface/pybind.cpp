@@ -24,7 +24,16 @@ PYBIND11_MODULE(binding, m) {
 
     m.def("add", &add, "A function that adds two numbers");
     m.def("greet", &greet, "A function that greets");
-   /*
+    py::class_<Point>(m, "Point")
+        .def(py::init<>())
+        .def(py::init<double, double>())
+        .def("print", &Point::print)
+        .def("__repr__",
+        [](const Point &a) {
+             return "<example.Point '" + std::to_string(a.x()) + "'>";
+        });
+  
+    /*
     m.def("newMessage", &data::serialization::newMessage, "Create new FB message");
     m.def("readMessage", &data::serialization::readMessage, "Read FB message from file");
 

@@ -7,9 +7,9 @@ from functools import wraps
 sys.path.insert(0, '.')
 import binding
 import nbind
-N=1000000
 
 def perf(name):
+    N=1000000
     def decorator(function):
         @wraps(function)
         def wrapper(*args, **kwargs):
@@ -17,7 +17,7 @@ def perf(name):
             for i in range(N):
                 retval = function(*args, **kwargs)
             end = time.perf_counter()
-            print(f"{name} took {1000 * (end - start)} ms")
+            print(f"{name} took {(1000 * (end - start)):.2f} ms")
             return retval
         return wrapper
     return decorator
@@ -32,4 +32,8 @@ def nanobind_test():
 pybind_test()
 nanobind_test()
 
+ps = []
+for i in range(10000000):
+    ps.append(binding.Point(i,i))
+input("Press any key")
 #cProfile.run('binding.add(1,2)')
