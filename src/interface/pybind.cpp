@@ -2,6 +2,7 @@
 #include <pybind11/pybind11.h>
 #include <pybind11/stl_bind.h>
 #include "../core/Point.h"
+#include "../core/Curve.h"
 #include "pybind.h"
 
 namespace py = pybind11;
@@ -32,17 +33,15 @@ PYBIND11_MODULE(binding, m) {
         [](const Point &a) {
              return "<example.Point '" + std::to_string(a.x()) + "'>";
         });
-  
+    py::class_<Curve>(m, "Curve")
+            .def(py::init<unsigned int>())
+            .def("__repr__",&Curve::to_string);
+ 
     /*
     m.def("newMessage", &data::serialization::newMessage, "Create new FB message");
     m.def("readMessage", &data::serialization::readMessage, "Read FB message from file");
-
-    py::class_<Curve>(m, "Curve")
-            .def(py::init<>())
-            .def("add", &Curve::add)
-            .def_property_readonly("terms", &Curve::getTerms)
-            .def("__repr__",&Curve::to_string);
     */
 
+    
 
 }

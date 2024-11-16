@@ -5,19 +5,13 @@
 #include <iostream>
 #include "Curve.h"
 
-Curve::Curve() {
+Curve::Curve(unsigned int size):values(size) 
+{
     std::cout << "Curve created" << std::endl;
 }
 
-void Curve::add(float term, float value) {
-    terms.push_back(term);
-    values.push_back(value);
-}
 
 std::string Curve::to_string() {
-    return "<pricing.Curve size '" + std::to_string(terms.size()) + "'>";
+    return "<pricing.Curve size '" + std::to_string(values.size()) + "'>";
 }
 
-const std::vector<float> &Curve::getTerms() const {
-    return terms;
-}
