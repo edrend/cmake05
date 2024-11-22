@@ -7,7 +7,7 @@
 
 Curve::Curve(unsigned int size):values(size) 
 {
-    std::cout << "Curve created" << std::endl;
+    //std::cout << "Curve created" << std::endl;
 }
 
 
