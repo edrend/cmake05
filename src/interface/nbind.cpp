@@ -1,4 +1,5 @@
 #include <nanobind/nanobind.h>
+#include <nanobind/stl/string.h>
 #include "../core/Point.h"
 #include "../core/Curve.h"
 
