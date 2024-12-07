@@ -12,7 +12,9 @@ target_link_libraries(nbind
 target_link_libraries(binding
         PRIVATE
         core
-        pybind11::pybind11)
+        pybind11::pybind11
+        date::date
+      )
 #        pybind11::lto
 #        pybind11::embed
 #        pybind11::module)

@@ -1,7 +1,9 @@
+#include <cstdint>
 #include <iostream>
 #include <pybind11/pybind11.h>
 #include <pybind11/stl_bind.h>
 #include "../core/Point.h"
+#include "../core/DateTime.h"
 #include "../core/Curve.h"
 #include "pybind.h"
 
@@ -36,6 +38,10 @@ PYBIND11_MODULE(binding, m) {
     py::class_<Curve>(m, "Curve")
             .def(py::init<unsigned int>())
             .def("__repr__",&Curve::to_string);
+
+    py::class_<DateTime>(m, "DateTime")
+            .def(py::init<const uint32_t, const uint32_t , const uint32_t , const uint32_t , const uint32_t, const uint32_t>())
+            .def("__repr__", &DateTime::to_string, py::arg("format") ="%Y-%m-%d %H:%M:%S %z");
  
     /*
     m.def("newMessage", &data::serialization::newMessage, "Create new FB message");
