@@ -4,6 +4,7 @@
 Curve::Curve(unsigned int size) : values(size) {
   // std::cout << "Curve created" << std::endl;
   auto x = 5;
+  char a[10];
   std::cout << x << std::endl;
 }
 

@@ -4,11 +4,10 @@
 #include <vector>
 
 class Curve {
-public:
-  explicit Curve(unsigned int size);
-  std::string to_string();
+    public:
+        explicit Curve(unsigned int size);
+        std::string to_string();
 
-private:
-    std::vector<double> values;
-
+    private:
+        std::vector<double> values;
 };

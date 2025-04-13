@@ -4,11 +4,11 @@ add_library(binding MODULE
   #add_library(nbind MODULE  
 # nbind.cpp)
 #target_link_libraries(binding PRIVATE pybind11::embed)
-nanobind_add_module(nbind nbind.cpp)
-target_link_libraries(nbind 
-        PRIVATE
-        core 
-        )
+# nanobind_add_module(nbind nbind.cpp)
+#target_link_libraries(nbind 
+#        PRIVATE
+#        core 
+#        )
 target_link_libraries(binding
         PRIVATE
         core

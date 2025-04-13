@@ -10,11 +10,12 @@ message("Make file ${CMAKE_TOOLCHAIN_FILE}")
 set(CMAKE_CXX_STANDARD 23 CACHE STRING "C++ version selection")  # or 11, 14, 17, 20
 set(CMAKE_CXX_STANDARD_REQUIRED ON)  # optional, ensure standard is supported
 set(CMAKE_CXX_EXTENSIONS OFF)  # optional, keep compiler extensions off
+set(_BSD_SOURCE ON)
 
 
 find_package(Python COMPONENTS Interpreter Development REQUIRED)
 find_package(pybind11 CONFIG REQUIRED)
-find_package(nanobind CONFIG REQUIRED)
+# find_package(nanobind CONFIG REQUIRED)
 find_package(date CONFIG REQUIRED)
 find_package(fmt REQUIRED)
 
