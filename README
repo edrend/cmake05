@@ -1,5 +1,6 @@
 # Build
 cmake  --preset=linux-gcc-debug
+cmake  --build --preset=linux-gcc-debug
 
 
 libuuid

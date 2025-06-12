@@ -15,7 +15,8 @@ set(_BSD_SOURCE ON)
 
 find_package(Python COMPONENTS Interpreter Development REQUIRED)
 find_package(pybind11 CONFIG REQUIRED)
-# find_package(nanobind CONFIG REQUIRED)
+#find_package(nanobind CONFIG REQUIRED)
+find_package(EnTT CONFIG REQUIRED)
 find_package(date CONFIG REQUIRED)
 find_package(fmt REQUIRED)
 
