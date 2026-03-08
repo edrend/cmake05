@@ -6,7 +6,7 @@ build:
 	cmake --build /home/edik/dev/cmake05lib/build -j 10
 
 test: build
-  python test/test_load.py 
+  PYTHONPATH=build/src/interface python test/test_load.py 
 
 clean:
   rm -rf build

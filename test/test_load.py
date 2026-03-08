@@ -6,7 +6,7 @@ from functools import wraps
 
 sys.path.insert(0, '.')
 import binding
-import nbind
+# import nbind
 
 def perf(name):
     N=1000000
@@ -28,9 +28,9 @@ def pybind_test():
     binding.add(1, 5)
 
 
-@perf("nano")
-def nanobind_test():
-    nbind.add(1, 5)
+# @perf("nano")
+# def nanobind_test():
+#     nbind.add(1, 5)
 
 
 @perf("pybind point")
@@ -47,19 +47,19 @@ def pybind_curve():
 def nano_curve():
     binding.Curve(100)
 
-@perf("nanobind mem")
-def nano_mem():
-    nbind.Point(1,2)
+# @perf("nanobind mem")
+# def nano_mem():
+#     nbind.Point(1,2)
 
 pybind_test()
-nanobind_test()
+# nanobind_test()
 pybind_mem()
-nano_mem()
+# nano_mem()
 pybind_curve()
 nano_curve()
 
 ps = []
 for i in range(100000):
     ps.append(binding.Point(i,i))
-input("Press any key")
+# input("Press any key")
 #cProfile.run('binding.add(1,2)')

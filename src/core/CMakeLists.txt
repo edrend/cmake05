@@ -9,4 +9,5 @@ set_target_properties(core PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 target_link_libraries(core 
   PRIVATE
-    date::date)
+    date::date
+    date::date-tz)
