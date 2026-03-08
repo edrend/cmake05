@@ -13,6 +13,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)  # optional, keep compiler extensions off
 set(_BSD_SOURCE ON)
 
 
+set(Python_ROOT_DIR $ENV{CONDA_PREFIX})
 find_package(Python COMPONENTS Interpreter Development REQUIRED)
 find_package(pybind11 CONFIG REQUIRED)
 #find_package(nanobind CONFIG REQUIRED)

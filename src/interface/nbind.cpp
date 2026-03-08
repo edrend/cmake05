@@ -2,6 +2,7 @@
 #include "../core/Point.h"
 #include <nanobind/nanobind.h>
 #include <nanobind/stl/string.h>
+#include <type_traits>
 
 int add(int a, int b) { return a + b; }
 
