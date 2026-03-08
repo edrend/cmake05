@@ -31,12 +31,16 @@ PYBIND11_MODULE(binding, m) {
         .def(py::init<>())
         .def(py::init<double, double>())
         .def("print", &Point::print)
+        .def("__eq__", &Point::operator==)
+        .def("__hash__", [](const Point& p) { return std::hash<Point>{}(p); })
         .def("__repr__",
         [](const Point &a) {
              return "<example.Point '" + std::to_string(a.x()) + "'>";
         });
     py::class_<Curve>(m, "Curve")
             .def(py::init<unsigned int>())
+            .def("__eq__", &Curve::operator==)
+            .def("__hash__", [](const Curve& c) { return std::hash<Curve>{}(c); })
             .def("__repr__",&Curve::to_string);
 
     py::class_<DateTime>(m, "DateTime")
