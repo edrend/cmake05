@@ -1,65 +1,106 @@
 import sys
 import timeit
 import time
-import cProfile
 from functools import wraps
 
 sys.path.insert(0, '.')
 import binding
 import nbind
 
-def perf(name):
-    N=1000000
+# Pure Python implementations for comparison
+def py_add(a, b):
+    return a + b
+
+class PyPoint:
+    def __init__(self, x=0, y=0):
+        self._x = x
+        self._y = y
+    
+    def x(self):
+        return self._x
+    
+    def y(self):
+        return self._y
+    
+    def print(self):
+        print(f"Point ({self._x}, {self._y})")
+    
+    def __repr__(self):
+        return f"<example.Point '{self._x}'>"
+
+class PyCurve:
+    def __init__(self, size):
+        self.values = [0.0] * size
+    
+    def __repr__(self):
+        return f"<pricing.Curve size '{len(self.values)}'>"
+
+def perf(name, N=1000000):
     def decorator(function):
         @wraps(function)
         def wrapper(*args, **kwargs):
             start = time.perf_counter()
-            for i in range(N):
-                retval = function(*args, **kwargs)
+            for _ in range(N):
+                function(*args, **kwargs)
             end = time.perf_counter()
-            print(f"{name} took {(1000 * (end - start)):.2f} ms")
-            return retval
+            print(f"{name:15} | {N:8} iterations | {(1000 * (end - start)):8.2f} ms")
         return wrapper
     return decorator
 
+print(f"{'Test':15} | {'Iterations':8} | {'Time (ms)':10}")
+print("-" * 45)
 
+# --- Add Function ---
 @perf("pybind add")
-def pybind_test():
+def test_pybind_add():
     binding.add(1, 5)
 
-
-@perf("nano add")
-def nanobind_test():
+@perf("nanobind add")
+def test_nano_add():
     nbind.add(1, 5)
 
+@perf("python add")
+def test_python_add():
+    py_add(1, 5)
 
+test_pybind_add()
+test_nano_add()
+test_python_add()
+print("-" * 45)
+
+# --- Point Construction ---
 @perf("pybind point")
-def pybind_mem():
-    binding.Point(1, 2)
+def test_pybind_point():
+    binding.Point(1.0, 2.0)
 
 @perf("nanobind point")
-def nano_mem():
-    nbind.Point(1,2)
+def test_nano_point():
+    nbind.Point(1.0, 2.0)
 
+@perf("python point")
+def test_python_point():
+    PyPoint(1.0, 2.0)
 
-@perf("pybind curve")
-def pybind_curve():
+test_pybind_point()
+test_nano_point()
+test_python_point()
+print("-" * 45)
+
+# --- Curve Construction ---
+N_CURVE = 100000
+@perf("pybind curve", N=N_CURVE)
+def test_pybind_curve():
     binding.Curve(100)
 
+@perf("nanobind curve", N=N_CURVE)
+def test_nano_curve():
+    nbind.Curve(100)
 
-@perf("nano curve")
-def nano_curve():
-   nbind.Curve(100)
+@perf("python curve", N=N_CURVE)
+def test_python_curve():
+    PyCurve(100)
 
-pybind_test()
-nanobind_test()
-pybind_mem()
-nano_mem()
-pybind_curve()
-nano_curve()
-
-ps = []
-for i in range(100000):
-    ps.append(binding.Point(i,i))
-# input("Press any key")
-#cProfile.run('binding.add(1,2)')
+test_pybind_curve()
+test_nano_curve()
+test_python_curve()
+print("-" * 45)
