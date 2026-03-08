@@ -37,6 +37,10 @@ def nanobind_test():
 def pybind_mem():
     binding.Point(1, 2)
 
+@perf("nanobind point")
+def nano_mem():
+    nbind.Point(1,2)
+
 
 @perf("pybind curve")
 def pybind_curve():
@@ -47,17 +51,12 @@ def pybind_curve():
 def nano_curve():
    nbind.Curve(100)
 
-@perf("nanobind mem")
-def nano_mem():
-    nbind.Point(1,2)
-
 pybind_test()
 nanobind_test()
 pybind_mem()
 nano_mem()
 pybind_curve()
 nano_curve()
-nano_mem()
 
 ps = []
 for i in range(100000):
