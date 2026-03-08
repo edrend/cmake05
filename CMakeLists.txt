@@ -1,4 +1,5 @@
 cmake_minimum_required(VERSION 3.28)
+set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
 project(bench LANGUAGES CXX)
 
 # Setup vcpkg script with CMake (note: should be placed before project() call)

@@ -1,13 +1,13 @@
-CMAKE:="/usr/bin/cmake"
 alias b:=build
 PRESET:="linux-gcc-release"
 
 build:
-	export PATH="/usr/bin:$PATH" && {{CMAKE}} --preset {{PRESET}} -S /home/edik/dev/cmake05lib -B /home/edik/dev/cmake05lib/build
-	export PATH="/usr/bin:$PATH" && {{CMAKE}} --build /home/edik/dev/cmake05lib/build -j 10
+	cmake --preset {{PRESET}} -S /home/edik/dev/cmake05lib -B /home/edik/dev/cmake05lib/build -DVCPKG_CMAKE_CONFIGURE_OPTIONS="-DCMAKE_POLICY_VERSION_MINIMUM=3.5"
+	cmake --build /home/edik/dev/cmake05lib/build -j 10
 
 test: build
-  PYTHONPATH=build/src/interface python test/test_load.py 
+  PYTHON_EXE=$(find build/vcpkg_installed -name python3 -type f -executable | head -n 1); \
+  PYTHONPATH=build/src/interface $PYTHON_EXE test/test_load.py 
 
 clean:
   rm -rf build
