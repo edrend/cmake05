@@ -1,6 +1,7 @@
 #pragma once
 
 #include <functional>
+#include <compare>
 
 class Point {
 public:
@@ -11,13 +12,7 @@ public:
   double x()const {return _x;} ;
   double y()const {return _y;} ;
 
-  bool operator==(const Point& other) const {
-    return _x == other._x && _y == other._y;
-  }
-
-  bool operator!=(const Point& other) const {
-    return !(*this == other);
-  }
+  auto operator<=>(const Point&) const = default;
 
   void print();
 private:

@@ -3,19 +3,14 @@
 #include <string>
 #include <vector>
 #include <functional>
+#include <compare>
 
 class Curve {
     public:
         explicit Curve(unsigned int size);
         std::string to_string();
 
-        bool operator==(const Curve& other) const {
-            return values == other.values;
-        }
-
-        bool operator!=(const Curve& other) const {
-            return !(*this == other);
-        }
+        auto operator<=>(const Curve&) const = default;
 
         const std::vector<double>& get_values() const { return values; }
 

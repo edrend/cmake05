@@ -12,6 +12,10 @@ cdef extern from "../core/Point.h":
         void print()
         bool operator==(const Point&) const
         bool operator!=(const Point&) const
+        bool operator<(const Point&) const
+        bool operator<=(const Point&) const
+        bool operator>(const Point&) const
+        bool operator>=(const Point&) const
 
 cdef extern from "../core/Curve.h":
     cdef cppclass Curve:
@@ -19,6 +23,10 @@ cdef extern from "../core/Curve.h":
         string to_string()
         bool operator==(const Curve&) const
         bool operator!=(const Curve&) const
+        bool operator<(const Curve&) const
+        bool operator<=(const Curve&) const
+        bool operator>(const Curve&) const
+        bool operator>=(const Curve&) const
 
 def add(int a, int b):
     return a + b
@@ -36,10 +44,18 @@ cdef class CyPoint:
     def print(self):
         self._thisptr.print()
     def __richcmp__(self, CyPoint other, int op):
-        if op == 2: # ==
+        if op == 0: # <
+            return self._thisptr[0] < other._thisptr[0]
+        elif op == 1: # <=
+            return self._thisptr[0] <= other._thisptr[0]
+        elif op == 2: # ==
             return self._thisptr[0] == other._thisptr[0]
         elif op == 3: # !=
             return self._thisptr[0] != other._thisptr[0]
+        elif op == 4: # >
+            return self._thisptr[0] > other._thisptr[0]
+        elif op == 5: # >=
+            return self._thisptr[0] >= other._thisptr[0]
         return NotImplemented
     def __hash__(self):
         return hash((self.x(), self.y()))
@@ -53,10 +69,18 @@ cdef class CyCurve:
     def __dealloc__(self):
         del self._thisptr
     def __richcmp__(self, CyCurve other, int op):
-        if op == 2: # ==
+        if op == 0: # <
+            return self._thisptr[0] < other._thisptr[0]
+        elif op == 1: # <=
+            return self._thisptr[0] <= other._thisptr[0]
+        elif op == 2: # ==
             return self._thisptr[0] == other._thisptr[0]
         elif op == 3: # !=
             return self._thisptr[0] != other._thisptr[0]
+        elif op == 4: # >
+            return self._thisptr[0] > other._thisptr[0]
+        elif op == 5: # >=
+            return self._thisptr[0] >= other._thisptr[0]
         return NotImplemented
     def __hash__(self):
         # Cython hashing of C++ object

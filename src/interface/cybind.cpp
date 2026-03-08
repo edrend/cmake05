@@ -1564,7 +1564,7 @@ static const char* const __pyx_f[] = {
 struct __pyx_obj_6cybind_CyPoint;
 struct __pyx_obj_6cybind_CyCurve;
 
-/* "cybind.pyx":26
+/* "cybind.pyx":34
  *     return a + b
  * 
  * cdef class CyPoint:             # <<<<<<<<<<<<<<
@@ -1577,7 +1577,7 @@ struct __pyx_obj_6cybind_CyPoint {
 };
 
 
-/* "cybind.pyx":49
+/* "cybind.pyx":65
  *         return f"<example.Point '{self._thisptr.x()}'>"
  * 
  * cdef class CyCurve:             # <<<<<<<<<<<<<<
@@ -2962,8 +2962,8 @@ static CYTHON_INLINE PyObject *__pyx_convert_PyByteArray_string_to_py_6libcpp_6s
   return __pyx_r;
 }
 
-/* "cybind.pyx":23
- *         bool operator!=(const Curve&) const
+/* "cybind.pyx":31
+ *         bool operator>=(const Curve&) const
  * 
  * def add(int a, int b):             # <<<<<<<<<<<<<<
  *     return a + b
@@ -3010,39 +3010,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_a,&__pyx_mstate_global->__pyx_n_u_b,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 23, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 31, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 23, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 31, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 23, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 31, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "add", 0) < (0)) __PYX_ERR(0, 23, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "add", 0) < (0)) __PYX_ERR(0, 31, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("add", 1, 2, 2, i); __PYX_ERR(0, 23, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("add", 1, 2, 2, i); __PYX_ERR(0, 31, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 23, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 31, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 23, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 31, __pyx_L3_error)
     }
-    __pyx_v_a = __Pyx_PyLong_As_int(values[0]); if (unlikely((__pyx_v_a == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 23, __pyx_L3_error)
-    __pyx_v_b = __Pyx_PyLong_As_int(values[1]); if (unlikely((__pyx_v_b == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 23, __pyx_L3_error)
+    __pyx_v_a = __Pyx_PyLong_As_int(values[0]); if (unlikely((__pyx_v_a == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 31, __pyx_L3_error)
+    __pyx_v_b = __Pyx_PyLong_As_int(values[1]); if (unlikely((__pyx_v_b == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 31, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("add", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 23, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("add", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 31, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3072,7 +3072,7 @@ static PyObject *__pyx_pf_6cybind_add(CYTHON_UNUSED PyObject *__pyx_self, int __
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("add", 0);
 
-  /* "cybind.pyx":24
+  /* "cybind.pyx":32
  * 
  * def add(int a, int b):
  *     return a + b             # <<<<<<<<<<<<<<
@@ -3080,14 +3080,14 @@ static PyObject *__pyx_pf_6cybind_add(CYTHON_UNUSED PyObject *__pyx_self, int __
  * cdef class CyPoint:
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyLong_From_int((__pyx_v_a + __pyx_v_b)); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 24, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyLong_From_int((__pyx_v_a + __pyx_v_b)); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 32, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "cybind.pyx":23
- *         bool operator!=(const Curve&) const
+  /* "cybind.pyx":31
+ *         bool operator>=(const Curve&) const
  * 
  * def add(int a, int b):             # <<<<<<<<<<<<<<
  *     return a + b
@@ -3105,7 +3105,7 @@ static PyObject *__pyx_pf_6cybind_add(CYTHON_UNUSED PyObject *__pyx_self, int __
   return __pyx_r;
 }
 
-/* "cybind.pyx":28
+/* "cybind.pyx":36
  * cdef class CyPoint:
  *     cdef Point* _thisptr
  *     def __cinit__(self, double x=0, double y=0):             # <<<<<<<<<<<<<<
@@ -3136,50 +3136,50 @@ static int __pyx_pw_6cybind_7CyPoint_1__cinit__(PyObject *__pyx_v_self, PyObject
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_x,&__pyx_mstate_global->__pyx_n_u_y,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_VARARGS(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 28, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 36, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_VARARGS(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 28, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 36, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 28, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 36, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__cinit__", 0) < (0)) __PYX_ERR(0, 28, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__cinit__", 0) < (0)) __PYX_ERR(0, 36, __pyx_L3_error)
     } else {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_VARARGS(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 28, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 36, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 28, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 36, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
     }
     if (values[0]) {
-      __pyx_v_x = __Pyx_PyFloat_AsDouble(values[0]); if (unlikely((__pyx_v_x == (double)-1) && PyErr_Occurred())) __PYX_ERR(0, 28, __pyx_L3_error)
+      __pyx_v_x = __Pyx_PyFloat_AsDouble(values[0]); if (unlikely((__pyx_v_x == (double)-1) && PyErr_Occurred())) __PYX_ERR(0, 36, __pyx_L3_error)
     } else {
       __pyx_v_x = ((double)0.0);
     }
     if (values[1]) {
-      __pyx_v_y = __Pyx_PyFloat_AsDouble(values[1]); if (unlikely((__pyx_v_y == (double)-1) && PyErr_Occurred())) __PYX_ERR(0, 28, __pyx_L3_error)
+      __pyx_v_y = __Pyx_PyFloat_AsDouble(values[1]); if (unlikely((__pyx_v_y == (double)-1) && PyErr_Occurred())) __PYX_ERR(0, 36, __pyx_L3_error)
     } else {
       __pyx_v_y = ((double)0.0);
     }
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__cinit__", 0, 0, 2, __pyx_nargs); __PYX_ERR(0, 28, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__cinit__", 0, 0, 2, __pyx_nargs); __PYX_ERR(0, 36, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3207,7 +3207,7 @@ static int __pyx_pf_6cybind_7CyPoint___cinit__(struct __pyx_obj_6cybind_CyPoint 
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
 
-  /* "cybind.pyx":29
+  /* "cybind.pyx":37
  *     cdef Point* _thisptr
  *     def __cinit__(self, double x=0, double y=0):
  *         self._thisptr = new Point(x, y)             # <<<<<<<<<<<<<<
@@ -3218,11 +3218,11 @@ static int __pyx_pf_6cybind_7CyPoint___cinit__(struct __pyx_obj_6cybind_CyPoint 
     __pyx_t_1 = new Point(__pyx_v_x, __pyx_v_y);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(0, 29, __pyx_L1_error)
+    __PYX_ERR(0, 37, __pyx_L1_error)
   }
   __pyx_v_self->_thisptr = __pyx_t_1;
 
-  /* "cybind.pyx":28
+  /* "cybind.pyx":36
  * cdef class CyPoint:
  *     cdef Point* _thisptr
  *     def __cinit__(self, double x=0, double y=0):             # <<<<<<<<<<<<<<
@@ -3240,7 +3240,7 @@ static int __pyx_pf_6cybind_7CyPoint___cinit__(struct __pyx_obj_6cybind_CyPoint 
   return __pyx_r;
 }
 
-/* "cybind.pyx":30
+/* "cybind.pyx":38
  *     def __cinit__(self, double x=0, double y=0):
  *         self._thisptr = new Point(x, y)
  *     def __dealloc__(self):             # <<<<<<<<<<<<<<
@@ -3263,7 +3263,7 @@ static void __pyx_pw_6cybind_7CyPoint_3__dealloc__(PyObject *__pyx_v_self) {
 
 static void __pyx_pf_6cybind_7CyPoint_2__dealloc__(struct __pyx_obj_6cybind_CyPoint *__pyx_v_self) {
 
-  /* "cybind.pyx":31
+  /* "cybind.pyx":39
  *         self._thisptr = new Point(x, y)
  *     def __dealloc__(self):
  *         del self._thisptr             # <<<<<<<<<<<<<<
@@ -3272,7 +3272,7 @@ static void __pyx_pf_6cybind_7CyPoint_2__dealloc__(struct __pyx_obj_6cybind_CyPo
 */
   delete __pyx_v_self->_thisptr;
 
-  /* "cybind.pyx":30
+  /* "cybind.pyx":38
  *     def __cinit__(self, double x=0, double y=0):
  *         self._thisptr = new Point(x, y)
  *     def __dealloc__(self):             # <<<<<<<<<<<<<<
@@ -3283,7 +3283,7 @@ static void __pyx_pf_6cybind_7CyPoint_2__dealloc__(struct __pyx_obj_6cybind_CyPo
   /* function exit code */
 }
 
-/* "cybind.pyx":32
+/* "cybind.pyx":40
  *     def __dealloc__(self):
  *         del self._thisptr
  *     def x(self):             # <<<<<<<<<<<<<<
@@ -3342,7 +3342,7 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_4x(struct __pyx_obj_6cybind_CyPoint *
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("x", 0);
 
-  /* "cybind.pyx":33
+  /* "cybind.pyx":41
  *         del self._thisptr
  *     def x(self):
  *         return self._thisptr.x()             # <<<<<<<<<<<<<<
@@ -3350,13 +3350,13 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_4x(struct __pyx_obj_6cybind_CyPoint *
  *         return self._thisptr.y()
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = PyFloat_FromDouble(__pyx_v_self->_thisptr->x()); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 33, __pyx_L1_error)
+  __pyx_t_1 = PyFloat_FromDouble(__pyx_v_self->_thisptr->x()); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 41, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "cybind.pyx":32
+  /* "cybind.pyx":40
  *     def __dealloc__(self):
  *         del self._thisptr
  *     def x(self):             # <<<<<<<<<<<<<<
@@ -3375,7 +3375,7 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_4x(struct __pyx_obj_6cybind_CyPoint *
   return __pyx_r;
 }
 
-/* "cybind.pyx":34
+/* "cybind.pyx":42
  *     def x(self):
  *         return self._thisptr.x()
  *     def y(self):             # <<<<<<<<<<<<<<
@@ -3434,7 +3434,7 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_6y(struct __pyx_obj_6cybind_CyPoint *
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("y", 0);
 
-  /* "cybind.pyx":35
+  /* "cybind.pyx":43
  *         return self._thisptr.x()
  *     def y(self):
  *         return self._thisptr.y()             # <<<<<<<<<<<<<<
@@ -3442,13 +3442,13 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_6y(struct __pyx_obj_6cybind_CyPoint *
  *         self._thisptr.print()
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = PyFloat_FromDouble(__pyx_v_self->_thisptr->y()); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 35, __pyx_L1_error)
+  __pyx_t_1 = PyFloat_FromDouble(__pyx_v_self->_thisptr->y()); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 43, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "cybind.pyx":34
+  /* "cybind.pyx":42
  *     def x(self):
  *         return self._thisptr.x()
  *     def y(self):             # <<<<<<<<<<<<<<
@@ -3467,7 +3467,7 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_6y(struct __pyx_obj_6cybind_CyPoint *
   return __pyx_r;
 }
 
-/* "cybind.pyx":36
+/* "cybind.pyx":44
  *     def y(self):
  *         return self._thisptr.y()
  *     def print(self):             # <<<<<<<<<<<<<<
@@ -3522,16 +3522,16 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_8print(struct __pyx_obj_6cybind_CyPoi
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("print", 0);
 
-  /* "cybind.pyx":37
+  /* "cybind.pyx":45
  *         return self._thisptr.y()
  *     def print(self):
  *         self._thisptr.print()             # <<<<<<<<<<<<<<
  *     def __richcmp__(self, CyPoint other, int op):
- *         if op == 2: # ==
+ *         if op == 0: # <
 */
   __pyx_v_self->_thisptr->print();
 
-  /* "cybind.pyx":36
+  /* "cybind.pyx":44
  *     def y(self):
  *         return self._thisptr.y()
  *     def print(self):             # <<<<<<<<<<<<<<
@@ -3546,12 +3546,12 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_8print(struct __pyx_obj_6cybind_CyPoi
   return __pyx_r;
 }
 
-/* "cybind.pyx":38
+/* "cybind.pyx":46
  *     def print(self):
  *         self._thisptr.print()
  *     def __richcmp__(self, CyPoint other, int op):             # <<<<<<<<<<<<<<
- *         if op == 2: # ==
- *             return self._thisptr[0] == other._thisptr[0]
+ *         if op == 0: # <
+ *             return self._thisptr[0] < other._thisptr[0]
 */
 
 /* Python wrapper */
@@ -3565,7 +3565,7 @@ static PyObject *__pyx_pw_6cybind_7CyPoint_11__richcmp__(PyObject *__pyx_v_self,
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__richcmp__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_other), __pyx_mstate_global->__pyx_ptype_6cybind_CyPoint, 1, "other", 0))) __PYX_ERR(0, 38, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_other), __pyx_mstate_global->__pyx_ptype_6cybind_CyPoint, 1, "other", 0))) __PYX_ERR(0, 46, __pyx_L1_error)
   __pyx_r = __pyx_pf_6cybind_7CyPoint_10__richcmp__(((struct __pyx_obj_6cybind_CyPoint *)__pyx_v_self), ((struct __pyx_obj_6cybind_CyPoint *)__pyx_v_other), ((int)__pyx_v_op));
 
   /* function exit code */
@@ -3588,68 +3588,164 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_10__richcmp__(struct __pyx_obj_6cybin
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__richcmp__", 0);
 
-  /* "cybind.pyx":39
+  /* "cybind.pyx":47
  *         self._thisptr.print()
  *     def __richcmp__(self, CyPoint other, int op):
- *         if op == 2: # ==             # <<<<<<<<<<<<<<
- *             return self._thisptr[0] == other._thisptr[0]
- *         elif op == 3: # !=
+ *         if op == 0: # <             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] < other._thisptr[0]
+ *         elif op == 1: # <=
 */
   switch (__pyx_v_op) {
-    case 2:
+    case 0:
 
-    /* "cybind.pyx":40
+    /* "cybind.pyx":48
  *     def __richcmp__(self, CyPoint other, int op):
- *         if op == 2: # ==
- *             return self._thisptr[0] == other._thisptr[0]             # <<<<<<<<<<<<<<
- *         elif op == 3: # !=
- *             return self._thisptr[0] != other._thisptr[0]
+ *         if op == 0: # <
+ *             return self._thisptr[0] < other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         elif op == 1: # <=
+ *             return self._thisptr[0] <= other._thisptr[0]
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) == (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 40, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) < (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 48, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "cybind.pyx":39
+    /* "cybind.pyx":47
  *         self._thisptr.print()
  *     def __richcmp__(self, CyPoint other, int op):
- *         if op == 2: # ==             # <<<<<<<<<<<<<<
+ *         if op == 0: # <             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] < other._thisptr[0]
+ *         elif op == 1: # <=
+*/
+    break;
+    case 1:
+
+    /* "cybind.pyx":50
+ *             return self._thisptr[0] < other._thisptr[0]
+ *         elif op == 1: # <=
+ *             return self._thisptr[0] <= other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         elif op == 2: # ==
+ *             return self._thisptr[0] == other._thisptr[0]
+*/
+    __Pyx_XDECREF(__pyx_r);
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) <= (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 50, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __pyx_r = __pyx_t_1;
+    __pyx_t_1 = 0;
+    goto __pyx_L0;
+
+    /* "cybind.pyx":49
+ *         if op == 0: # <
+ *             return self._thisptr[0] < other._thisptr[0]
+ *         elif op == 1: # <=             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] <= other._thisptr[0]
+ *         elif op == 2: # ==
+*/
+    break;
+    case 2:
+
+    /* "cybind.pyx":52
+ *             return self._thisptr[0] <= other._thisptr[0]
+ *         elif op == 2: # ==
+ *             return self._thisptr[0] == other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         elif op == 3: # !=
+ *             return self._thisptr[0] != other._thisptr[0]
+*/
+    __Pyx_XDECREF(__pyx_r);
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) == (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 52, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __pyx_r = __pyx_t_1;
+    __pyx_t_1 = 0;
+    goto __pyx_L0;
+
+    /* "cybind.pyx":51
+ *         elif op == 1: # <=
+ *             return self._thisptr[0] <= other._thisptr[0]
+ *         elif op == 2: # ==             # <<<<<<<<<<<<<<
  *             return self._thisptr[0] == other._thisptr[0]
  *         elif op == 3: # !=
 */
     break;
     case 3:
 
-    /* "cybind.pyx":42
+    /* "cybind.pyx":54
  *             return self._thisptr[0] == other._thisptr[0]
  *         elif op == 3: # !=
  *             return self._thisptr[0] != other._thisptr[0]             # <<<<<<<<<<<<<<
- *         return NotImplemented
- *     def __hash__(self):
+ *         elif op == 4: # >
+ *             return self._thisptr[0] > other._thisptr[0]
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) != (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 42, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) != (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 54, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "cybind.pyx":41
- *         if op == 2: # ==
+    /* "cybind.pyx":53
+ *         elif op == 2: # ==
  *             return self._thisptr[0] == other._thisptr[0]
  *         elif op == 3: # !=             # <<<<<<<<<<<<<<
  *             return self._thisptr[0] != other._thisptr[0]
+ *         elif op == 4: # >
+*/
+    break;
+    case 4:
+
+    /* "cybind.pyx":56
+ *             return self._thisptr[0] != other._thisptr[0]
+ *         elif op == 4: # >
+ *             return self._thisptr[0] > other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         elif op == 5: # >=
+ *             return self._thisptr[0] >= other._thisptr[0]
+*/
+    __Pyx_XDECREF(__pyx_r);
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) > (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 56, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __pyx_r = __pyx_t_1;
+    __pyx_t_1 = 0;
+    goto __pyx_L0;
+
+    /* "cybind.pyx":55
+ *         elif op == 3: # !=
+ *             return self._thisptr[0] != other._thisptr[0]
+ *         elif op == 4: # >             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] > other._thisptr[0]
+ *         elif op == 5: # >=
+*/
+    break;
+    case 5:
+
+    /* "cybind.pyx":58
+ *             return self._thisptr[0] > other._thisptr[0]
+ *         elif op == 5: # >=
+ *             return self._thisptr[0] >= other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         return NotImplemented
+ *     def __hash__(self):
+*/
+    __Pyx_XDECREF(__pyx_r);
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) >= (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 58, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __pyx_r = __pyx_t_1;
+    __pyx_t_1 = 0;
+    goto __pyx_L0;
+
+    /* "cybind.pyx":57
+ *         elif op == 4: # >
+ *             return self._thisptr[0] > other._thisptr[0]
+ *         elif op == 5: # >=             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] >= other._thisptr[0]
  *         return NotImplemented
 */
     break;
     default: break;
   }
 
-  /* "cybind.pyx":43
- *         elif op == 3: # !=
- *             return self._thisptr[0] != other._thisptr[0]
+  /* "cybind.pyx":59
+ *         elif op == 5: # >=
+ *             return self._thisptr[0] >= other._thisptr[0]
  *         return NotImplemented             # <<<<<<<<<<<<<<
  *     def __hash__(self):
  *         return hash((self.x(), self.y()))
@@ -3659,12 +3755,12 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_10__richcmp__(struct __pyx_obj_6cybin
   __pyx_r = __pyx_builtin_NotImplemented;
   goto __pyx_L0;
 
-  /* "cybind.pyx":38
+  /* "cybind.pyx":46
  *     def print(self):
  *         self._thisptr.print()
  *     def __richcmp__(self, CyPoint other, int op):             # <<<<<<<<<<<<<<
- *         if op == 2: # ==
- *             return self._thisptr[0] == other._thisptr[0]
+ *         if op == 0: # <
+ *             return self._thisptr[0] < other._thisptr[0]
 */
 
   /* function exit code */
@@ -3678,8 +3774,8 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_10__richcmp__(struct __pyx_obj_6cybin
   return __pyx_r;
 }
 
-/* "cybind.pyx":44
- *             return self._thisptr[0] != other._thisptr[0]
+/* "cybind.pyx":60
+ *             return self._thisptr[0] >= other._thisptr[0]
  *         return NotImplemented
  *     def __hash__(self):             # <<<<<<<<<<<<<<
  *         return hash((self.x(), self.y()))
@@ -3714,7 +3810,7 @@ static Py_hash_t __pyx_pf_6cybind_7CyPoint_12__hash__(struct __pyx_obj_6cybind_C
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__hash__", 0);
 
-  /* "cybind.pyx":45
+  /* "cybind.pyx":61
  *         return NotImplemented
  *     def __hash__(self):
  *         return hash((self.x(), self.y()))             # <<<<<<<<<<<<<<
@@ -3728,7 +3824,7 @@ static Py_hash_t __pyx_pf_6cybind_7CyPoint_12__hash__(struct __pyx_obj_6cybind_C
     PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_x, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 45, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_t_4 = ((PyObject *)__pyx_v_self);
@@ -3738,24 +3834,24 @@ static Py_hash_t __pyx_pf_6cybind_7CyPoint_12__hash__(struct __pyx_obj_6cybind_C
     PyObject *__pyx_callargs[2] = {__pyx_t_4, NULL};
     __pyx_t_2 = __Pyx_PyObject_FastCallMethod((PyObject*)__pyx_mstate_global->__pyx_n_u_y, __pyx_callargs+__pyx_t_3, (1-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 45, __pyx_L1_error)
+    if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 61, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
   }
-  __pyx_t_4 = PyTuple_New(2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 45, __pyx_L1_error)
+  __pyx_t_4 = PyTuple_New(2); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 61, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_GIVEREF(__pyx_t_1);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 0, __pyx_t_1) != (0)) __PYX_ERR(0, 45, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 0, __pyx_t_1) != (0)) __PYX_ERR(0, 61, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_2);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 1, __pyx_t_2) != (0)) __PYX_ERR(0, 45, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 1, __pyx_t_2) != (0)) __PYX_ERR(0, 61, __pyx_L1_error);
   __pyx_t_1 = 0;
   __pyx_t_2 = 0;
-  __pyx_t_5 = PyObject_Hash(__pyx_t_4); if (unlikely(__pyx_t_5 == ((Py_hash_t)-1))) __PYX_ERR(0, 45, __pyx_L1_error)
+  __pyx_t_5 = PyObject_Hash(__pyx_t_4); if (unlikely(__pyx_t_5 == ((Py_hash_t)-1))) __PYX_ERR(0, 61, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   __pyx_r = __pyx_t_5;
   goto __pyx_L0;
 
-  /* "cybind.pyx":44
- *             return self._thisptr[0] != other._thisptr[0]
+  /* "cybind.pyx":60
+ *             return self._thisptr[0] >= other._thisptr[0]
  *         return NotImplemented
  *     def __hash__(self):             # <<<<<<<<<<<<<<
  *         return hash((self.x(), self.y()))
@@ -3775,7 +3871,7 @@ static Py_hash_t __pyx_pf_6cybind_7CyPoint_12__hash__(struct __pyx_obj_6cybind_C
   return __pyx_r;
 }
 
-/* "cybind.pyx":46
+/* "cybind.pyx":62
  *     def __hash__(self):
  *         return hash((self.x(), self.y()))
  *     def __repr__(self):             # <<<<<<<<<<<<<<
@@ -3809,7 +3905,7 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_14__repr__(struct __pyx_obj_6cybind_C
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__repr__", 0);
 
-  /* "cybind.pyx":47
+  /* "cybind.pyx":63
  *         return hash((self.x(), self.y()))
  *     def __repr__(self):
  *         return f"<example.Point '{self._thisptr.x()}'>"             # <<<<<<<<<<<<<<
@@ -3817,23 +3913,23 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_14__repr__(struct __pyx_obj_6cybind_C
  * cdef class CyCurve:
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = PyFloat_FromDouble(__pyx_v_self->_thisptr->x()); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 47, __pyx_L1_error)
+  __pyx_t_1 = PyFloat_FromDouble(__pyx_v_self->_thisptr->x()); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 63, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_FormatSimple(__pyx_t_1, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 47, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_FormatSimple(__pyx_t_1, __pyx_mstate_global->__pyx_empty_unicode); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 63, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_3[0] = __pyx_mstate_global->__pyx_kp_u_example_Point;
   __pyx_t_3[1] = __pyx_t_2;
   __pyx_t_3[2] = __pyx_mstate_global->__pyx_kp_u_;
   __pyx_t_1 = __Pyx_PyUnicode_Join(__pyx_t_3, 3, 16 + __Pyx_PyUnicode_GET_LENGTH(__pyx_t_2) + 2, 127 | __Pyx_PyUnicode_MAX_CHAR_VALUE(__pyx_t_2));
-  if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 47, __pyx_L1_error)
+  if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 63, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "cybind.pyx":46
+  /* "cybind.pyx":62
  *     def __hash__(self):
  *         return hash((self.x(), self.y()))
  *     def __repr__(self):             # <<<<<<<<<<<<<<
@@ -4057,7 +4153,7 @@ static PyObject *__pyx_pf_6cybind_7CyPoint_18__setstate_cython__(CYTHON_UNUSED s
   return __pyx_r;
 }
 
-/* "cybind.pyx":51
+/* "cybind.pyx":67
  * cdef class CyCurve:
  *     cdef Curve* _thisptr
  *     def __cinit__(self, unsigned int size):             # <<<<<<<<<<<<<<
@@ -4087,32 +4183,32 @@ static int __pyx_pw_6cybind_7CyCurve_1__cinit__(PyObject *__pyx_v_self, PyObject
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_size,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_VARARGS(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 51, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 67, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 51, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 67, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__cinit__", 0) < (0)) __PYX_ERR(0, 51, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__cinit__", 0) < (0)) __PYX_ERR(0, 67, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 1, 1, i); __PYX_ERR(0, 51, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 1, 1, i); __PYX_ERR(0, 67, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 51, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 67, __pyx_L3_error)
     }
-    __pyx_v_size = __Pyx_PyLong_As_unsigned_int(values[0]); if (unlikely((__pyx_v_size == (unsigned int)-1) && PyErr_Occurred())) __PYX_ERR(0, 51, __pyx_L3_error)
+    __pyx_v_size = __Pyx_PyLong_As_unsigned_int(values[0]); if (unlikely((__pyx_v_size == (unsigned int)-1) && PyErr_Occurred())) __PYX_ERR(0, 67, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 51, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 67, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4140,7 +4236,7 @@ static int __pyx_pf_6cybind_7CyCurve___cinit__(struct __pyx_obj_6cybind_CyCurve 
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
 
-  /* "cybind.pyx":52
+  /* "cybind.pyx":68
  *     cdef Curve* _thisptr
  *     def __cinit__(self, unsigned int size):
  *         self._thisptr = new Curve(size)             # <<<<<<<<<<<<<<
@@ -4151,11 +4247,11 @@ static int __pyx_pf_6cybind_7CyCurve___cinit__(struct __pyx_obj_6cybind_CyCurve 
     __pyx_t_1 = new Curve(__pyx_v_size);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(0, 52, __pyx_L1_error)
+    __PYX_ERR(0, 68, __pyx_L1_error)
   }
   __pyx_v_self->_thisptr = __pyx_t_1;
 
-  /* "cybind.pyx":51
+  /* "cybind.pyx":67
  * cdef class CyCurve:
  *     cdef Curve* _thisptr
  *     def __cinit__(self, unsigned int size):             # <<<<<<<<<<<<<<
@@ -4173,7 +4269,7 @@ static int __pyx_pf_6cybind_7CyCurve___cinit__(struct __pyx_obj_6cybind_CyCurve 
   return __pyx_r;
 }
 
-/* "cybind.pyx":53
+/* "cybind.pyx":69
  *     def __cinit__(self, unsigned int size):
  *         self._thisptr = new Curve(size)
  *     def __dealloc__(self):             # <<<<<<<<<<<<<<
@@ -4196,16 +4292,16 @@ static void __pyx_pw_6cybind_7CyCurve_3__dealloc__(PyObject *__pyx_v_self) {
 
 static void __pyx_pf_6cybind_7CyCurve_2__dealloc__(struct __pyx_obj_6cybind_CyCurve *__pyx_v_self) {
 
-  /* "cybind.pyx":54
+  /* "cybind.pyx":70
  *         self._thisptr = new Curve(size)
  *     def __dealloc__(self):
  *         del self._thisptr             # <<<<<<<<<<<<<<
  *     def __richcmp__(self, CyCurve other, int op):
- *         if op == 2: # ==
+ *         if op == 0: # <
 */
   delete __pyx_v_self->_thisptr;
 
-  /* "cybind.pyx":53
+  /* "cybind.pyx":69
  *     def __cinit__(self, unsigned int size):
  *         self._thisptr = new Curve(size)
  *     def __dealloc__(self):             # <<<<<<<<<<<<<<
@@ -4216,12 +4312,12 @@ static void __pyx_pf_6cybind_7CyCurve_2__dealloc__(struct __pyx_obj_6cybind_CyCu
   /* function exit code */
 }
 
-/* "cybind.pyx":55
+/* "cybind.pyx":71
  *     def __dealloc__(self):
  *         del self._thisptr
  *     def __richcmp__(self, CyCurve other, int op):             # <<<<<<<<<<<<<<
- *         if op == 2: # ==
- *             return self._thisptr[0] == other._thisptr[0]
+ *         if op == 0: # <
+ *             return self._thisptr[0] < other._thisptr[0]
 */
 
 /* Python wrapper */
@@ -4235,7 +4331,7 @@ static PyObject *__pyx_pw_6cybind_7CyCurve_5__richcmp__(PyObject *__pyx_v_self, 
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__richcmp__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_other), __pyx_mstate_global->__pyx_ptype_6cybind_CyCurve, 1, "other", 0))) __PYX_ERR(0, 55, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_other), __pyx_mstate_global->__pyx_ptype_6cybind_CyCurve, 1, "other", 0))) __PYX_ERR(0, 71, __pyx_L1_error)
   __pyx_r = __pyx_pf_6cybind_7CyCurve_4__richcmp__(((struct __pyx_obj_6cybind_CyCurve *)__pyx_v_self), ((struct __pyx_obj_6cybind_CyCurve *)__pyx_v_other), ((int)__pyx_v_op));
 
   /* function exit code */
@@ -4258,68 +4354,164 @@ static PyObject *__pyx_pf_6cybind_7CyCurve_4__richcmp__(struct __pyx_obj_6cybind
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__richcmp__", 0);
 
-  /* "cybind.pyx":56
+  /* "cybind.pyx":72
  *         del self._thisptr
  *     def __richcmp__(self, CyCurve other, int op):
- *         if op == 2: # ==             # <<<<<<<<<<<<<<
- *             return self._thisptr[0] == other._thisptr[0]
- *         elif op == 3: # !=
+ *         if op == 0: # <             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] < other._thisptr[0]
+ *         elif op == 1: # <=
 */
   switch (__pyx_v_op) {
-    case 2:
+    case 0:
 
-    /* "cybind.pyx":57
+    /* "cybind.pyx":73
  *     def __richcmp__(self, CyCurve other, int op):
- *         if op == 2: # ==
- *             return self._thisptr[0] == other._thisptr[0]             # <<<<<<<<<<<<<<
- *         elif op == 3: # !=
- *             return self._thisptr[0] != other._thisptr[0]
+ *         if op == 0: # <
+ *             return self._thisptr[0] < other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         elif op == 1: # <=
+ *             return self._thisptr[0] <= other._thisptr[0]
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) == (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 57, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) < (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 73, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "cybind.pyx":56
+    /* "cybind.pyx":72
  *         del self._thisptr
  *     def __richcmp__(self, CyCurve other, int op):
- *         if op == 2: # ==             # <<<<<<<<<<<<<<
+ *         if op == 0: # <             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] < other._thisptr[0]
+ *         elif op == 1: # <=
+*/
+    break;
+    case 1:
+
+    /* "cybind.pyx":75
+ *             return self._thisptr[0] < other._thisptr[0]
+ *         elif op == 1: # <=
+ *             return self._thisptr[0] <= other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         elif op == 2: # ==
+ *             return self._thisptr[0] == other._thisptr[0]
+*/
+    __Pyx_XDECREF(__pyx_r);
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) <= (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 75, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __pyx_r = __pyx_t_1;
+    __pyx_t_1 = 0;
+    goto __pyx_L0;
+
+    /* "cybind.pyx":74
+ *         if op == 0: # <
+ *             return self._thisptr[0] < other._thisptr[0]
+ *         elif op == 1: # <=             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] <= other._thisptr[0]
+ *         elif op == 2: # ==
+*/
+    break;
+    case 2:
+
+    /* "cybind.pyx":77
+ *             return self._thisptr[0] <= other._thisptr[0]
+ *         elif op == 2: # ==
+ *             return self._thisptr[0] == other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         elif op == 3: # !=
+ *             return self._thisptr[0] != other._thisptr[0]
+*/
+    __Pyx_XDECREF(__pyx_r);
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) == (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 77, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __pyx_r = __pyx_t_1;
+    __pyx_t_1 = 0;
+    goto __pyx_L0;
+
+    /* "cybind.pyx":76
+ *         elif op == 1: # <=
+ *             return self._thisptr[0] <= other._thisptr[0]
+ *         elif op == 2: # ==             # <<<<<<<<<<<<<<
  *             return self._thisptr[0] == other._thisptr[0]
  *         elif op == 3: # !=
 */
     break;
     case 3:
 
-    /* "cybind.pyx":59
+    /* "cybind.pyx":79
  *             return self._thisptr[0] == other._thisptr[0]
  *         elif op == 3: # !=
  *             return self._thisptr[0] != other._thisptr[0]             # <<<<<<<<<<<<<<
- *         return NotImplemented
- *     def __hash__(self):
+ *         elif op == 4: # >
+ *             return self._thisptr[0] > other._thisptr[0]
 */
     __Pyx_XDECREF(__pyx_r);
-    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) != (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 59, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) != (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 79, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_r = __pyx_t_1;
     __pyx_t_1 = 0;
     goto __pyx_L0;
 
-    /* "cybind.pyx":58
- *         if op == 2: # ==
+    /* "cybind.pyx":78
+ *         elif op == 2: # ==
  *             return self._thisptr[0] == other._thisptr[0]
  *         elif op == 3: # !=             # <<<<<<<<<<<<<<
  *             return self._thisptr[0] != other._thisptr[0]
+ *         elif op == 4: # >
+*/
+    break;
+    case 4:
+
+    /* "cybind.pyx":81
+ *             return self._thisptr[0] != other._thisptr[0]
+ *         elif op == 4: # >
+ *             return self._thisptr[0] > other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         elif op == 5: # >=
+ *             return self._thisptr[0] >= other._thisptr[0]
+*/
+    __Pyx_XDECREF(__pyx_r);
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) > (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 81, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __pyx_r = __pyx_t_1;
+    __pyx_t_1 = 0;
+    goto __pyx_L0;
+
+    /* "cybind.pyx":80
+ *         elif op == 3: # !=
+ *             return self._thisptr[0] != other._thisptr[0]
+ *         elif op == 4: # >             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] > other._thisptr[0]
+ *         elif op == 5: # >=
+*/
+    break;
+    case 5:
+
+    /* "cybind.pyx":83
+ *             return self._thisptr[0] > other._thisptr[0]
+ *         elif op == 5: # >=
+ *             return self._thisptr[0] >= other._thisptr[0]             # <<<<<<<<<<<<<<
+ *         return NotImplemented
+ *     def __hash__(self):
+*/
+    __Pyx_XDECREF(__pyx_r);
+    __pyx_t_1 = __Pyx_PyBool_FromLong(((__pyx_v_self->_thisptr[0]) >= (__pyx_v_other->_thisptr[0]))); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 83, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_1);
+    __pyx_r = __pyx_t_1;
+    __pyx_t_1 = 0;
+    goto __pyx_L0;
+
+    /* "cybind.pyx":82
+ *         elif op == 4: # >
+ *             return self._thisptr[0] > other._thisptr[0]
+ *         elif op == 5: # >=             # <<<<<<<<<<<<<<
+ *             return self._thisptr[0] >= other._thisptr[0]
  *         return NotImplemented
 */
     break;
     default: break;
   }
 
-  /* "cybind.pyx":60
- *         elif op == 3: # !=
- *             return self._thisptr[0] != other._thisptr[0]
+  /* "cybind.pyx":84
+ *         elif op == 5: # >=
+ *             return self._thisptr[0] >= other._thisptr[0]
  *         return NotImplemented             # <<<<<<<<<<<<<<
  *     def __hash__(self):
  *         # Cython hashing of C++ object
@@ -4329,12 +4521,12 @@ static PyObject *__pyx_pf_6cybind_7CyCurve_4__richcmp__(struct __pyx_obj_6cybind
   __pyx_r = __pyx_builtin_NotImplemented;
   goto __pyx_L0;
 
-  /* "cybind.pyx":55
+  /* "cybind.pyx":71
  *     def __dealloc__(self):
  *         del self._thisptr
  *     def __richcmp__(self, CyCurve other, int op):             # <<<<<<<<<<<<<<
- *         if op == 2: # ==
- *             return self._thisptr[0] == other._thisptr[0]
+ *         if op == 0: # <
+ *             return self._thisptr[0] < other._thisptr[0]
 */
 
   /* function exit code */
@@ -4348,8 +4540,8 @@ static PyObject *__pyx_pf_6cybind_7CyCurve_4__richcmp__(struct __pyx_obj_6cybind
   return __pyx_r;
 }
 
-/* "cybind.pyx":61
- *             return self._thisptr[0] != other._thisptr[0]
+/* "cybind.pyx":85
+ *             return self._thisptr[0] >= other._thisptr[0]
  *         return NotImplemented
  *     def __hash__(self):             # <<<<<<<<<<<<<<
  *         # Cython hashing of C++ object
@@ -4374,7 +4566,7 @@ static Py_hash_t __pyx_pw_6cybind_7CyCurve_7__hash__(PyObject *__pyx_v_self) {
 static Py_hash_t __pyx_pf_6cybind_7CyCurve_6__hash__(CYTHON_UNUSED struct __pyx_obj_6cybind_CyCurve *__pyx_v_self) {
   Py_hash_t __pyx_r;
 
-  /* "cybind.pyx":67
+  /* "cybind.pyx":91
  *         # Actually, let's just make it consistent with the others.
  *         # I'll add a way to get values or just use a placeholder for now.
  *         return 42             # <<<<<<<<<<<<<<
@@ -4384,8 +4576,8 @@ static Py_hash_t __pyx_pf_6cybind_7CyCurve_6__hash__(CYTHON_UNUSED struct __pyx_
   __pyx_r = 42;
   goto __pyx_L0;
 
-  /* "cybind.pyx":61
- *             return self._thisptr[0] != other._thisptr[0]
+  /* "cybind.pyx":85
+ *             return self._thisptr[0] >= other._thisptr[0]
  *         return NotImplemented
  *     def __hash__(self):             # <<<<<<<<<<<<<<
  *         # Cython hashing of C++ object
@@ -4398,7 +4590,7 @@ static Py_hash_t __pyx_pf_6cybind_7CyCurve_6__hash__(CYTHON_UNUSED struct __pyx_
   return __pyx_r;
 }
 
-/* "cybind.pyx":68
+/* "cybind.pyx":92
  *         # I'll add a way to get values or just use a placeholder for now.
  *         return 42
  *     def __repr__(self):             # <<<<<<<<<<<<<<
@@ -4429,19 +4621,19 @@ static PyObject *__pyx_pf_6cybind_7CyCurve_8__repr__(struct __pyx_obj_6cybind_Cy
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__repr__", 0);
 
-  /* "cybind.pyx":69
+  /* "cybind.pyx":93
  *         return 42
  *     def __repr__(self):
  *         return self._thisptr.to_string().decode('utf-8')             # <<<<<<<<<<<<<<
 */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_decode_cpp_string(__pyx_v_self->_thisptr->to_string(), 0, PY_SSIZE_T_MAX, NULL, NULL, PyUnicode_DecodeUTF8); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 69, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_decode_cpp_string(__pyx_v_self->_thisptr->to_string(), 0, PY_SSIZE_T_MAX, NULL, NULL, PyUnicode_DecodeUTF8); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 93, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "cybind.pyx":68
+  /* "cybind.pyx":92
  *         # I'll add a way to get values or just use a placeholder for now.
  *         return 42
  *     def __repr__(self):             # <<<<<<<<<<<<<<
@@ -4997,15 +5189,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   __Pyx_RefNannySetupContext("__Pyx_modinit_type_init_code", 0);
   /*--- Type init code ---*/
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_6cybind_CyPoint = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_6cybind_CyPoint_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_6cybind_CyPoint)) __PYX_ERR(0, 26, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_6cybind_CyPoint_spec, __pyx_mstate->__pyx_ptype_6cybind_CyPoint) < (0)) __PYX_ERR(0, 26, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_6cybind_CyPoint = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_6cybind_CyPoint_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_6cybind_CyPoint)) __PYX_ERR(0, 34, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_6cybind_CyPoint_spec, __pyx_mstate->__pyx_ptype_6cybind_CyPoint) < (0)) __PYX_ERR(0, 34, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_6cybind_CyPoint = &__pyx_type_6cybind_CyPoint;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_6cybind_CyPoint) < (0)) __PYX_ERR(0, 26, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_6cybind_CyPoint) < (0)) __PYX_ERR(0, 34, __pyx_L1_error)
   #endif
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_6cybind_CyPoint);
@@ -5015,18 +5207,18 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
     __pyx_mstate->__pyx_ptype_6cybind_CyPoint->tp_getattro = PyObject_GenericGetAttr;
   }
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_CyPoint, (PyObject *) __pyx_mstate->__pyx_ptype_6cybind_CyPoint) < (0)) __PYX_ERR(0, 26, __pyx_L1_error)
-  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_6cybind_CyPoint) < (0)) __PYX_ERR(0, 26, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_CyPoint, (PyObject *) __pyx_mstate->__pyx_ptype_6cybind_CyPoint) < (0)) __PYX_ERR(0, 34, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_6cybind_CyPoint) < (0)) __PYX_ERR(0, 34, __pyx_L1_error)
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_6cybind_CyCurve = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_6cybind_CyCurve_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_6cybind_CyCurve)) __PYX_ERR(0, 49, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_6cybind_CyCurve_spec, __pyx_mstate->__pyx_ptype_6cybind_CyCurve) < (0)) __PYX_ERR(0, 49, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_6cybind_CyCurve = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_6cybind_CyCurve_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_6cybind_CyCurve)) __PYX_ERR(0, 65, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_6cybind_CyCurve_spec, __pyx_mstate->__pyx_ptype_6cybind_CyCurve) < (0)) __PYX_ERR(0, 65, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_6cybind_CyCurve = &__pyx_type_6cybind_CyCurve;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_6cybind_CyCurve) < (0)) __PYX_ERR(0, 49, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_6cybind_CyCurve) < (0)) __PYX_ERR(0, 65, __pyx_L1_error)
   #endif
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_6cybind_CyCurve);
@@ -5036,8 +5228,8 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
     __pyx_mstate->__pyx_ptype_6cybind_CyCurve->tp_getattro = PyObject_GenericGetAttr;
   }
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_CyCurve, (PyObject *) __pyx_mstate->__pyx_ptype_6cybind_CyCurve) < (0)) __PYX_ERR(0, 49, __pyx_L1_error)
-  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_6cybind_CyCurve) < (0)) __PYX_ERR(0, 49, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_CyCurve, (PyObject *) __pyx_mstate->__pyx_ptype_6cybind_CyCurve) < (0)) __PYX_ERR(0, 65, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_6cybind_CyCurve) < (0)) __PYX_ERR(0, 65, __pyx_L1_error)
   __Pyx_RefNannyFinishContext();
   return 0;
   __pyx_L1_error:;
@@ -5338,64 +5530,64 @@ __Pyx_RefNannySetupContext("PyInit_cybind", 0);
   (void)__Pyx_modinit_function_import_code(__pyx_mstate);
   /*--- Execution code ---*/
 
-  /* "cybind.pyx":23
- *         bool operator!=(const Curve&) const
+  /* "cybind.pyx":31
+ *         bool operator>=(const Curve&) const
  * 
  * def add(int a, int b):             # <<<<<<<<<<<<<<
  *     return a + b
  * 
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6cybind_1add, 0, __pyx_mstate_global->__pyx_n_u_add, NULL, __pyx_mstate_global->__pyx_n_u_cybind, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 23, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6cybind_1add, 0, __pyx_mstate_global->__pyx_n_u_add, NULL, __pyx_mstate_global->__pyx_n_u_cybind, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 31, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_add, __pyx_t_2) < (0)) __PYX_ERR(0, 23, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_add, __pyx_t_2) < (0)) __PYX_ERR(0, 31, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "cybind.pyx":32
+  /* "cybind.pyx":40
  *     def __dealloc__(self):
  *         del self._thisptr
  *     def x(self):             # <<<<<<<<<<<<<<
  *         return self._thisptr.x()
  *     def y(self):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6cybind_7CyPoint_5x, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_CyPoint_x, NULL, __pyx_mstate_global->__pyx_n_u_cybind, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 32, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6cybind_7CyPoint_5x, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_CyPoint_x, NULL, __pyx_mstate_global->__pyx_n_u_cybind, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 40, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6cybind_CyPoint, __pyx_mstate_global->__pyx_n_u_x, __pyx_t_2) < (0)) __PYX_ERR(0, 32, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6cybind_CyPoint, __pyx_mstate_global->__pyx_n_u_x, __pyx_t_2) < (0)) __PYX_ERR(0, 40, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "cybind.pyx":34
+  /* "cybind.pyx":42
  *     def x(self):
  *         return self._thisptr.x()
  *     def y(self):             # <<<<<<<<<<<<<<
  *         return self._thisptr.y()
  *     def print(self):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6cybind_7CyPoint_7y, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_CyPoint_y, NULL, __pyx_mstate_global->__pyx_n_u_cybind, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 34, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6cybind_7CyPoint_7y, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_CyPoint_y, NULL, __pyx_mstate_global->__pyx_n_u_cybind, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 42, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6cybind_CyPoint, __pyx_mstate_global->__pyx_n_u_y, __pyx_t_2) < (0)) __PYX_ERR(0, 34, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6cybind_CyPoint, __pyx_mstate_global->__pyx_n_u_y, __pyx_t_2) < (0)) __PYX_ERR(0, 42, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "cybind.pyx":36
+  /* "cybind.pyx":44
  *     def y(self):
  *         return self._thisptr.y()
  *     def print(self):             # <<<<<<<<<<<<<<
  *         self._thisptr.print()
  *     def __richcmp__(self, CyPoint other, int op):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6cybind_7CyPoint_9print, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_CyPoint_print, NULL, __pyx_mstate_global->__pyx_n_u_cybind, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 36, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6cybind_7CyPoint_9print, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_CyPoint_print, NULL, __pyx_mstate_global->__pyx_n_u_cybind, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 44, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6cybind_CyPoint, __pyx_mstate_global->__pyx_n_u_print, __pyx_t_2) < (0)) __PYX_ERR(0, 36, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6cybind_CyPoint, __pyx_mstate_global->__pyx_n_u_print, __pyx_t_2) < (0)) __PYX_ERR(0, 44, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
   /* "(tree fragment)":1
@@ -5498,7 +5690,7 @@ __Pyx_RefNannySetupContext("PyInit_cybind", 0);
 
 static int __Pyx_InitCachedBuiltins(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
-  __pyx_builtin_NotImplemented = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_NotImplemented); if (!__pyx_builtin_NotImplemented) __PYX_ERR(0, 43, __pyx_L1_error)
+  __pyx_builtin_NotImplemented = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_NotImplemented); if (!__pyx_builtin_NotImplemented) __PYX_ERR(0, 59, __pyx_L1_error)
 
   /* Cached unbound methods */
   __pyx_mstate->__pyx_umethod_PyDict_Type_items.type = (PyObject*)&PyDict_Type;
@@ -5624,22 +5816,22 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
   PyObject* tuple_dedup_map = PyDict_New();
   if (unlikely(!tuple_dedup_map)) return -1;
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 23};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 31};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_a, __pyx_mstate->__pyx_n_u_b};
     __pyx_mstate_global->__pyx_codeobj_tab[0] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_interface_cybind_pyx, __pyx_mstate->__pyx_n_u_add, __pyx_mstate->__pyx_kp_b_iso88591_2Rq, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[0])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 32};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 40};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[1] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_interface_cybind_pyx, __pyx_mstate->__pyx_n_u_x, __pyx_mstate->__pyx_kp_b_iso88591_A_t9Ba, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[1])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 34};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 42};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_interface_cybind_pyx, __pyx_mstate->__pyx_n_u_y, __pyx_mstate->__pyx_kp_b_iso88591_A_t9Ba, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 36};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 44};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_interface_cybind_pyx, __pyx_mstate->__pyx_n_u_print, __pyx_mstate->__pyx_kp_b_iso88591_A_IV1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
   }
