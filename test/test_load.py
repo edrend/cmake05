@@ -23,12 +23,12 @@ def perf(name):
     return decorator
 
 
-@perf("pybind")
+@perf("pybind add")
 def pybind_test():
     binding.add(1, 5)
 
 
-@perf("nano")
+@perf("nano add")
 def nanobind_test():
     nbind.add(1, 5)
 
@@ -57,6 +57,7 @@ pybind_mem()
 nano_mem()
 pybind_curve()
 nano_curve()
+nano_mem()
 
 ps = []
 for i in range(100000):
