@@ -7,7 +7,7 @@ ext = Extension(
     sources=["src/interface/cybind.pyx", "src/core/Point.cpp", "src/core/Curve.cpp"],
     include_dirs=["src/core"],
     language="c++",
-    extra_compile_args=["-std=c++20"],
+    extra_compile_args=["-std=c++20", "-O3", "-DNDEBUG"],
 )
 
 setup(

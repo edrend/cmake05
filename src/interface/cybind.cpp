@@ -8,7 +8,9 @@
             "src/core/Point.h"
         ],
         "extra_compile_args": [
-            "-std=c++20"
+            "-std=c++20",
+            "-O3",
+            "-DNDEBUG"
         ],
         "include_dirs": [
             "src/interface",
