@@ -6,6 +6,11 @@ from functools import wraps
 sys.path.insert(0, '.')
 import binding
 import nbind
+try:
+    import cybind
+except ImportError:
+    print("Warning: Cython module not found. Make sure to build it first.")
+    cybind = None
 
 # Pure Python implementations for comparison
 def py_add(a, b):
@@ -48,7 +53,7 @@ def perf(name, N=1000000):
     return decorator
 
 print(f"{'Test':15} | {'Iterations':8} | {'Time (ms)':10}")
-print("-" * 45)
+print("-" * 55)
 
 # --- Add Function ---
 @perf("pybind add")
@@ -63,10 +68,15 @@ def test_nano_add():
 def test_python_add():
     py_add(1, 5)
 
+@perf("cython add")
+def test_cython_add():
+    if cybind: cybind.add(1, 5)
+
 test_pybind_add()
 test_nano_add()
 test_python_add()
-print("-" * 45)
+test_cython_add()
+print("-" * 55)
 
 # --- Point Construction ---
 @perf("pybind point")
@@ -81,10 +91,15 @@ def test_nano_point():
 def test_python_point():
     PyPoint(1.0, 2.0)
 
+@perf("cython point")
+def test_cython_point():
+    if cybind: cybind.CyPoint(1.0, 2.0)
+
 test_pybind_point()
 test_nano_point()
 test_python_point()
-print("-" * 45)
+test_cython_point()
+print("-" * 55)
 
 # --- Curve Construction ---
 N_CURVE = 100000
@@ -100,7 +115,12 @@ def test_nano_curve():
 def test_python_curve():
     PyCurve(100)
 
+@perf("cython curve", N=N_CURVE)
+def test_cython_curve():
+    if cybind: cybind.CyCurve(100)
+
 test_pybind_curve()
 test_nano_curve()
 test_python_curve()
-print("-" * 45)
+test_cython_curve()
+print("-" * 55)
