@@ -45,7 +45,7 @@ def pybind_curve():
 
 @perf("nano curve")
 def nano_curve():
-    binding.Curve(100)
+   nbind.Curve(100)
 
 @perf("nanobind mem")
 def nano_mem():
